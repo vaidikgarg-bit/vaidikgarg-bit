@@ -21,13 +21,18 @@ Outside upstream work I'm building [Study Vault](https://github.com/vaidikgarg-b
 | --- | --- | --- |
 | [Apache HugeGraph](https://github.com/pulls?q=is%3Apr+author%3Avaidikgarg-bit+repo%3Aapache%2Fhugegraph+repo%3Aapache%2Fhugegraph-doc) | 6 merged · 0 open | Store module fixes: row hashing and dedup in scan iterators, id-only projections, MultiListIterator cleanup, and the tests around them.<br><sub>Latest: <a href="https://github.com/apache/hugegraph/pull/3445">#3445</a> — fix(store): harden MultiListIterator close and next</sub> |
 | [Apache Fineract back-office UI](https://github.com/pulls?q=is%3Apr+author%3Avaidikgarg-bit+repo%3Aapache%2Ffineract-backoffice-ui) | 6 merged · 0 open | Angular screens: client dates, scheduler job editing, SMS gateway setup, share dividend approval.<br><sub>Latest: <a href="https://github.com/apache/fineract-backoffice-ui/pull/867">#867</a> — feat(audit): open audit entries and filter the trail on the server</sub> |
+| [s-and-ai-ru-6/tips](https://github.com/pulls?q=is%3Apr+author%3Avaidikgarg-bit+repo%3As-and-ai-ru-6%2Ftips) | 0 merged · 5 open | <sub>Latest: <a href="https://github.com/s-and-ai-ru-6/tips/pull/35">#35</a> — R11-T030: Predict-then-verify exercise for git fetch -p</sub> |
 | [arshilkxwork/Hacktober-Fest](https://github.com/pulls?q=is%3Apr+author%3Avaidikgarg-bit+repo%3Aarshilkxwork%2FHacktober-Fest) | 3 merged · 0 open | <sub>Latest: <a href="https://github.com/arshilkxwork/Hacktober-Fest/pull/12">#12</a> — Add the decision explorer and the decision page with its timeline</sub> |
 
 ## Open PRs
 
 Open pull requests in upstream projects (refreshed automatically).
 
-_None right now._
+- [s-and-ai-ru-6/tips#35](https://github.com/s-and-ai-ru-6/tips/pull/35) — R11-T030: Predict-then-verify exercise for git fetch -p
+- [s-and-ai-ru-6/tips#34](https://github.com/s-and-ai-ru-6/tips/pull/34) — R11-T029: Prerequisites checklist for git ls-files -t
+- [s-and-ai-ru-6/tips#33](https://github.com/s-and-ai-ru-6/tips/pull/33) — R11-T028: Executable test for listing unpushed commits
+- [s-and-ai-ru-6/tips#32](https://github.com/s-and-ai-ru-6/tips/pull/32) — R11-T033: Recovery walkthrough for git branch --contains
+- [s-and-ai-ru-6/tips#31](https://github.com/s-and-ai-ru-6/tips/pull/31) — R11-T032: Before/after diagram for git clean -f -d
 
 ## Stats
 
@@ -42,4 +47,4 @@ Java · Python · TypeScript · JavaScript · Angular · FastAPI · SQLite · Ro
 
 ---
 
-<sub>Auto-updated 2026-11-29 · [workflow](.github/workflows/update-readme.yml)</sub>
+<sub>Auto-updated 2026-11-30 · [workflow](.github/workflows/update-readme.yml)</sub>
